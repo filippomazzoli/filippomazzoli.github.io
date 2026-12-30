@@ -647,6 +647,64 @@ footer.sticky-bottom {
     text-decoration: none;
   }
 
+  // Illustrated courses retain a quiet card; all others remain text rows.
+  .teaching-courses--illustrated {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 250px));
+    gap: 0.5rem 0.875rem;
+    align-items: stretch;
+
+    > li:not(.teaching-course-card) {
+      grid-column: 1 / -1;
+    }
+  }
+
+  .teaching-course-card {
+    min-width: 0;
+
+    .teaching-course-card-link {
+      display: flex;
+      flex-direction: column;
+      flex-wrap: nowrap;
+      align-items: stretch;
+      gap: 0;
+      height: 100%;
+      padding: 0;
+      border: 1px solid var(--global-divider-color);
+      border-radius: 4px;
+      background-color: var(--global-card-bg-color);
+      box-shadow: none;
+    }
+
+    .teaching-course-card-link:focus-visible {
+      outline: 2px solid var(--global-theme-color);
+      outline-offset: 3px;
+    }
+
+    .teaching-course-artwork {
+      display: block;
+      width: 100%;
+      height: 180px;
+      object-fit: contain;
+      padding: 10px 10px 0;
+      border-radius: 3px 3px 0 0;
+      // Preserve the contrast of the original transparent illustrations in both themes.
+      background-color: #f4f4f4;
+    }
+
+    .teaching-course-card-label {
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      padding: 14px 16px;
+      overflow-wrap: anywhere;
+    }
+
+    .teaching-course-description {
+      font-size: 0.95rem;
+    }
+  }
+
   .teaching-course-title {
     color: var(--global-theme-color);
     font-weight: 500;
@@ -663,10 +721,14 @@ footer.sticky-bottom {
 }
 
 @media (max-width: 575.98px) {
-  .teaching-list .teaching-course-link {
+  .teaching-list .teaching-course-link:not(.teaching-course-card-link) {
     flex-direction: column;
     align-items: flex-start;
     gap: 0.1rem;
+  }
+
+  .teaching-list .teaching-courses--illustrated {
+    grid-template-columns: minmax(0, 250px);
   }
 }
 
