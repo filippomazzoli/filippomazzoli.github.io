@@ -300,7 +300,8 @@ scholar:
   details_link: Details
 
   query: "@*"
-  # Keep the original preprint-year chronology, with a stable tie-breaker.
+  # List newest preprint years first; use preprint-order to preserve your
+  # preferred order among papers from the same year (smaller numbers first).
   sort_by: year-preprint, preprint-order
   order: descending, ascending
   group_by: none
