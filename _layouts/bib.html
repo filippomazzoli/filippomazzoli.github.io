@@ -125,7 +125,7 @@
         {% assign entrytype_text = entrytype | strip_html | strip %}
         <div class="periodical">
           {%- if publication_status == 'preprint' -%}
-            First posted: {{ entrydate | strip }}{%- if entry.journal != blank -%} · {{ entry.journal }}{%- endif -%}
+            First posted: {{ entrydate | strip }}{% if entry.journal != blank %} · {{ entry.journal }}{% endif %}
           {%- else -%}
             {{ entrytype }}{%- if entrytype_text != "" and entrydate != "" -%}, {% endif -%}{{ entrydate | strip }}
             {%- if entry['year-preprint'] and entry['year-preprint'] != blank -%}
