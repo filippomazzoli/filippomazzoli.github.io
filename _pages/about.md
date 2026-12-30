@@ -2,6 +2,7 @@
 layout: about
 title: about
 permalink: /
+pronouns: "(he/him)"
 subtitle: >-
   <span class="academic-role">Assistant Professor of Mathematics · <a href="https://mathdept.ucr.edu/">University of California, Riverside</a></span><br>
   <span class="academic-office">Skye Hall 378 · 900 University Ave. · Riverside, CA 92521, U.S.A.</span>
