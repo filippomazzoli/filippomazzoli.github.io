@@ -1,0 +1,13 @@
+---
+layout: page
+title: MATH 010B
+description: Calculus of Several Variables (part 2)
+img:
+importance: 1
+category: UCR (Winter 25)
+related_publications:
+---
+
+Winter 2025, University of California, Riverside.
+
+Undergraduate course.
