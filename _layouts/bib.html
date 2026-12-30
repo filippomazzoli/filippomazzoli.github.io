@@ -137,9 +137,10 @@
           {{ entry.note | strip }}
         </div>
 
+          {%- assign publication_abstract = entry.key | raw_publication_abstract -%}
           <!-- Links/Buttons -->
           <div class="links">
-          {%- if entry.abstract %}
+          {%- if publication_abstract != blank %}
             <button type="button" class="abstract btn btn-sm z-depth-0" aria-expanded="false" aria-controls="{{entry.key}}-abstract">Abstract</button>
           {%- endif %}
           {%- if entry.arxiv %}
@@ -225,10 +226,10 @@
           </div>
           {%- endif %}
 
-          {% if entry.abstract -%}
+          {% if publication_abstract != blank -%}
           <!-- Hidden abstract block -->
           <div id="{{entry.key}}-abstract" class="abstract hidden" hidden>
-            <p>{{ entry.abstract }}</p>
+            <p>{{ publication_abstract | escape }}</p>
           </div>
           {%- endif -%}
 

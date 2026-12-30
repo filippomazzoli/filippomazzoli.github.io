@@ -287,9 +287,8 @@ scholar:
   source: /_bibliography/
   bibliography: papers.bib
   bibliography_template: bib
-  # Note: if you have latex math in your bibtex, the latex filter
-  # preprocessing may conflict with MathJAX if the latter is enabled.
-  # See https://github.com/alshedivat/al-folio/issues/357.
+  # These filters format citation metadata. Abstracts bypass them via
+  # raw_publication_abstract so MathJax receives the original TeX braces.
   bibtex_filters: [latex,smallcaps, superscript]
 
   replace_strings: true
