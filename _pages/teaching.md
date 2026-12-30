@@ -4,7 +4,7 @@ title: teaching
 permalink: /teaching/
 description: Here is a list of the courses that I taught in the past.
 nav: true
-nav_order: 2
+nav_order: 3
 display_categories: [UCR (Fall 26), UCR (Winter 26), UCR (Fall 25), UCR (Winter 25), UCR (Fall 24), MPI MiS (Jan 24), UVA (Spring 23), UVA (Fall 22), UVA (Spring 22), UVA (Fall 21), UVA (Spring 21), UVA (Fall 20)]
 horizontal: false
 ---

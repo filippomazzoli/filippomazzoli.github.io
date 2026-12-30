@@ -4,7 +4,7 @@ permalink: /notes/
 title: notes
 description: Still under construction
 nav: true
-nav_order: 5
+nav_order: 4
 ---
 
 ### Reading seminars
