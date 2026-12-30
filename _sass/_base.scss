@@ -164,6 +164,57 @@ blockquote {
 }
 
 
+// Academic homepage
+
+.about-page {
+  .desc {
+    line-height: 1.6;
+  }
+
+  .academic-role {
+    font-size: 1.05rem;
+    font-weight: 500;
+  }
+
+  .academic-office {
+    color: var(--global-text-color-light);
+    font-size: 0.875rem;
+  }
+
+  .profile {
+    max-width: 210px;
+    width: 26%;
+    margin-bottom: 1rem;
+  }
+
+  .profile img {
+    box-shadow: none !important;
+  }
+
+  .social {
+    margin-top: 1.5rem;
+
+    .contact-icons {
+      font-size: 2rem;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+    }
+  }
+}
+
+@media (max-width: 575.98px) {
+  .about-page .profile.float-right,
+  .about-page .profile.float-left {
+    float: none !important;
+    width: 45%;
+    max-width: 170px;
+    margin: 0 auto 1.5rem;
+  }
+}
+
+
 // Navbar customization
 
 .navbar {
