@@ -2,11 +2,11 @@
 layout: cv
 permalink: /cv/
 title: cv
-description: Please click on the icon on the top right to download my CV if it does not show up in your browser.
+description: Use the PDF icon to open or download my CV if the embedded document does not appear in your browser.
 nav: true
 nav_order: 2
 cv_pdf: main.pdf
 ---
 <div style="width: 100%; height:800">
-<iframe src="https://filippomazzoli.github.io//assets/pdf/main.pdf" width="100%" height="800"></iframe>
+<iframe src="{{ page.cv_pdf | prepend: '/assets/pdf/' | relative_url }}" title="Filippo Mazzoli's curriculum vitae (PDF)" width="100%" height="800"></iframe>
 </div>

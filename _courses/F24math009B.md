@@ -11,3 +11,5 @@ related_publications:
 Fall 2024, University of California, Riverside.
 
 Undergraduate course.
+
+Course materials are available through [UCR Canvas (eLearn)](https://elearn.ucr.edu/). Sign in with your UCR NetID to access your courses.
