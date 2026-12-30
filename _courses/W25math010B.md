@@ -2,7 +2,7 @@
 layout: page
 title: MATH 010B
 description: Calculus of Several Variables (part 2)
-img:
+img: /assets/img/courses/ucr-math-010b.svg
 importance: 1
 category: UCR (Winter 25)
 related_publications:

@@ -33,16 +33,32 @@ Course materials for UC Riverside classes are available on [UCR Canvas (eLearn)]
     {% endif %}
     <h3 class="teaching-term">{{ term_parts[0] }} {{ year }}</h3>
     {% assign term_courses = site.courses | where: 'category', category | sort: 'importance' %}
-    <ul class="teaching-courses">
+    {% assign has_illustrations = false %}
+    {% for course in term_courses %}
+      {% if course.img and course.img != empty %}
+        {% assign has_illustrations = true %}
+      {% endif %}
+    {% endfor %}
+    <ul class="teaching-courses{% if has_illustrations %} teaching-courses--illustrated{% endif %}">
       {% for course in term_courses %}
-      <li>
+      {% if course.img and course.img != empty %}
+        {% assign illustrated = true %}
+      {% else %}
+        {% assign illustrated = false %}
+      {% endif %}
+      <li{% if illustrated %} class="teaching-course-card"{% endif %}>
         {% if course.redirect %}
-          <a href="{{ course.redirect }}" class="teaching-course-link">
+          <a href="{{ course.redirect }}" class="teaching-course-link{% if illustrated %} teaching-course-card-link{% endif %}">
         {% else %}
-          <a href="{{ course.url | relative_url }}" class="teaching-course-link">
+          <a href="{{ course.url | relative_url }}" class="teaching-course-link{% if illustrated %} teaching-course-card-link{% endif %}">
         {% endif %}
+          {% if illustrated %}
+            <img class="teaching-course-artwork" src="{{ course.img | relative_url }}" alt="" loading="lazy" decoding="async">
+            <span class="teaching-course-card-label">
+          {% endif %}
           <span class="teaching-course-title">{{ course.title }}</span>
           {% if course.description %}<span class="teaching-course-description">{{ course.description }}</span>{% endif %}
+          {% if illustrated %}</span>{% endif %}
         </a>
       </li>
       {% endfor %}
