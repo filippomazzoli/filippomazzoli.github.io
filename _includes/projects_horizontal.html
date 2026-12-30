@@ -15,7 +15,8 @@
         <div class="col-md-12">
         {%- endif -%}
           <div class="card-body">
-            <h3 class="card-title text-lowercase">{{ project.title }}</h3>
+            {% assign card_heading = include.heading_tag | default: 'h3' %}
+            <{{ card_heading }} class="h3 card-title text-lowercase">{{ project.title }}</{{ card_heading }}>
             <p class="card-text">{{ project.description }}</p>
             <div class="row ml-1 mr-1 p-0">
               {%- if project.github -%}

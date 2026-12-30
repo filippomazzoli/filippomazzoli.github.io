@@ -6,7 +6,7 @@ description:
 nav: true
 nav_order: 5
 ---
-Click [here](/publications/) to see the list of publications.
+View my [list of publications](/publications/).
 
 
 ### Some talks
