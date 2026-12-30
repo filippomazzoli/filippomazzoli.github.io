@@ -688,7 +688,7 @@ footer.sticky-bottom {
       object-fit: contain;
       padding: 10px 10px 0;
       border-radius: 3px 3px 0 0;
-      // Preserve the contrast of the original transparent illustrations in both themes.
+      // Keep the original artwork colors and backing in light mode.
       background-color: #f4f4f4;
     }
 
@@ -730,6 +730,13 @@ footer.sticky-bottom {
   .teaching-list .teaching-courses--illustrated {
     grid-template-columns: minmax(0, 250px);
   }
+}
+
+
+// Dark-only artwork treatment. Do not alter the source images or light theme.
+html[data-theme="dark"] .teaching-list .teaching-course-card .teaching-course-artwork {
+  background-color: transparent;
+  filter: invert(91%) hue-rotate(180deg) saturate(120%);
 }
 
 
