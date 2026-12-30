@@ -4,6 +4,21 @@
 
 // Typography
 
+// Override the theme's light defaults consistently in both color schemes.
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.navbar,
+.navbar .breadcrumb,
+.navbar .dropdown-menu a,
+table td {
+  font-weight: 400;
+}
+
 p,
 h1,
 h2,
@@ -278,7 +293,7 @@ blockquote {
 
   .navbar-nav .nav-item.active>.nav-link {
     background-color: inherit;
-    font-weight: bolder;
+    font-weight: 500;
     color: var(--global-theme-color);
 
     &:hover {
