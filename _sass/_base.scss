@@ -686,12 +686,13 @@ footer.sticky-bottom {
   }
 
   h2.bibliography {
-    color: var(--global-divider-color);
-    border-top: 1px solid var(--global-divider-color);
-    padding-top: 1rem;
-    margin-top: 2rem;
-    margin-bottom: -2rem;
-    text-align: right;
+    color: var(--global-text-color-light);
+    border-bottom: 1px solid var(--global-divider-color);
+    font-size: 1.4rem;
+    font-weight: 500;
+    padding-bottom: 0.45rem;
+    margin: 1.8rem 0 1rem;
+    text-align: left;
   }
 
   ol.bibliography {
@@ -700,7 +701,7 @@ footer.sticky-bottom {
     margin-top: 0;
 
     li {
-      margin-bottom: 1rem;
+      margin-bottom: 1.5rem;
 
       .preview {
         width: 100%;
@@ -709,21 +710,21 @@ footer.sticky-bottom {
       }
 
       .abbr {
-        height: 2rem;
-        margin-bottom: 0.5rem;
+        height: auto;
+        margin-bottom: 0.15rem;
 
         abbr {
           display: inline-block;
-          background-color: var(--global-theme-color);
-          padding-left: 1rem;
-          padding-right: 1rem;
+          color: var(--global-text-color-light);
+          background-color: transparent !important;
+          box-shadow: none;
+          padding: 0;
+          font-size: 0.8rem;
+          font-weight: 500;
+          text-transform: none;
 
           a {
-            color: white;
-
-            &:hover {
-              text-decoration: none;
-            }
+            color: var(--global-theme-color);
           }
         }
 
@@ -765,18 +766,36 @@ footer.sticky-bottom {
       }
 
       .links {
-        a.btn {
-          color: var(--global-text-color);
-          border: 1px solid var(--global-text-color);
-          padding-left: 1rem;
-          padding-right: 1rem;
-          padding-top: 0.25rem;
-          padding-bottom: 0.25rem;
-          margin-left: 0;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        gap: 0.15rem 0.9rem;
+        margin-top: 0.25rem;
 
-          &:hover {
+        .btn {
+          color: var(--global-theme-color);
+          background: transparent;
+          border: 0;
+          border-radius: 0;
+          box-shadow: none;
+          padding: 0.15rem 0;
+          margin: 0;
+          font-size: 0.85rem;
+          font-weight: 500;
+          text-transform: none;
+          line-height: 1.5;
+
+          &:hover,
+          &[aria-expanded='true'] {
             color: var(--global-theme-color);
-            border-color: var(--global-theme-color);
+            text-decoration: underline;
+            background: transparent;
+            box-shadow: none;
+          }
+
+          &:focus-visible {
+            outline: 2px solid var(--global-theme-color);
+            outline-offset: 3px;
           }
         }
       }
