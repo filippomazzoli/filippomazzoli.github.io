@@ -164,6 +164,64 @@ blockquote {
 }
 
 
+// Academic homepage
+
+.about-page {
+  .desc {
+    line-height: 1.6;
+  }
+
+  .post-title .pronouns {
+    color: var(--global-text-color-light);
+    font-size: 0.55em;
+    font-weight: 400;
+    white-space: nowrap;
+  }
+
+  .academic-role {
+    font-size: 1.05rem;
+    font-weight: 500;
+  }
+
+  .academic-office {
+    color: var(--global-text-color-light);
+    font-size: 0.875rem;
+  }
+
+  .profile {
+    max-width: 210px;
+    width: 26%;
+    margin-bottom: 1rem;
+  }
+
+  .profile img {
+    box-shadow: none !important;
+  }
+
+  .social {
+    margin-top: 1.5rem;
+
+    .contact-icons {
+      font-size: 2rem;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+    }
+  }
+}
+
+@media (max-width: 575.98px) {
+  .about-page .profile.float-right,
+  .about-page .profile.float-left {
+    float: none !important;
+    width: 45%;
+    max-width: 170px;
+    margin: 0 auto 1.5rem;
+  }
+}
+
+
 // Navbar customization
 
 .navbar {
@@ -350,9 +408,13 @@ footer.fixed-bottom {
 
 footer.sticky-bottom {
   border-top: 1px solid var(--global-divider-color);
-  padding-top: 40px;
-  padding-bottom: 40px;
-  font-size: 0.9rem;
+  padding: 1rem 0;
+  font-size: 0.8rem;
+  line-height: 1.6;
+
+  .container {
+    color: var(--global-text-color-light);
+  }
 }
 
 // CV
@@ -536,12 +598,75 @@ footer.sticky-bottom {
   }
 
   h2.category {
-    color: var(--global-divider-color);
+    color: var(--global-text-color-light);
     border-bottom: 1px solid var(--global-divider-color);
     padding-top: 0.5rem;
     margin-top: 2rem;
     margin-bottom: 1rem;
     text-align: right;
+  }
+}
+
+
+// Compact teaching history
+
+.teaching-list {
+  margin-top: 2rem;
+
+  .teaching-institution {
+    font-size: 1.45rem;
+    font-weight: 500;
+    border-bottom: 1px solid var(--global-divider-color);
+    padding-bottom: 0.5rem;
+    margin: 2rem 0 1rem;
+  }
+
+  .teaching-term {
+    color: var(--global-text-color-light);
+    font-size: 1rem;
+    font-weight: 500;
+    margin: 1.15rem 0 0.35rem;
+  }
+
+  .teaching-courses {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 0.75rem;
+
+    li {
+      margin-bottom: 0.35rem;
+    }
+  }
+
+  .teaching-course-link {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.15rem 0.75rem;
+    padding: 0.2rem 0;
+    text-decoration: none;
+  }
+
+  .teaching-course-title {
+    color: var(--global-theme-color);
+    font-weight: 500;
+  }
+
+  .teaching-course-description {
+    color: var(--global-text-color-light);
+  }
+
+  .teaching-course-link:hover .teaching-course-title,
+  .teaching-course-link:focus-visible .teaching-course-title {
+    text-decoration: underline;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .teaching-list .teaching-course-link {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.1rem;
   }
 }
 
@@ -568,12 +693,13 @@ footer.sticky-bottom {
   }
 
   h2.bibliography {
-    color: var(--global-divider-color);
-    border-top: 1px solid var(--global-divider-color);
-    padding-top: 1rem;
-    margin-top: 2rem;
-    margin-bottom: -2rem;
-    text-align: right;
+    color: var(--global-text-color-light);
+    border-bottom: 1px solid var(--global-divider-color);
+    font-size: 1.4rem;
+    font-weight: 500;
+    padding-bottom: 0.45rem;
+    margin: 1.8rem 0 1rem;
+    text-align: left;
   }
 
   ol.bibliography {
@@ -582,7 +708,7 @@ footer.sticky-bottom {
     margin-top: 0;
 
     li {
-      margin-bottom: 1rem;
+      margin-bottom: 1.5rem;
 
       .preview {
         width: 100%;
@@ -591,21 +717,21 @@ footer.sticky-bottom {
       }
 
       .abbr {
-        height: 2rem;
-        margin-bottom: 0.5rem;
+        height: auto;
+        margin-bottom: 0.15rem;
 
-        abbr {
+        abbr.badge {
           display: inline-block;
-          background-color: var(--global-theme-color);
-          padding-left: 1rem;
-          padding-right: 1rem;
+          color: var(--global-text-color-light) !important;
+          background-color: transparent !important;
+          box-shadow: none;
+          padding: 0;
+          font-size: 0.8rem;
+          font-weight: 500;
+          text-transform: none;
 
           a {
-            color: white;
-
-            &:hover {
-              text-decoration: none;
-            }
+            color: var(--global-theme-color) !important;
           }
         }
 
@@ -616,7 +742,7 @@ footer.sticky-bottom {
       }
 
       .title {
-        font-weight: bolder;
+        font-weight: 500;
       }
 
       .author {
@@ -647,18 +773,36 @@ footer.sticky-bottom {
       }
 
       .links {
-        a.btn {
-          color: var(--global-text-color);
-          border: 1px solid var(--global-text-color);
-          padding-left: 1rem;
-          padding-right: 1rem;
-          padding-top: 0.25rem;
-          padding-bottom: 0.25rem;
-          margin-left: 0;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        gap: 0.15rem 0.9rem;
+        margin-top: 0.25rem;
 
-          &:hover {
+        .btn {
+          color: var(--global-theme-color);
+          background: transparent;
+          border: 0;
+          border-radius: 0;
+          box-shadow: none;
+          padding: 0.15rem 0;
+          margin: 0;
+          font-size: 0.85rem;
+          font-weight: 500;
+          text-transform: none;
+          line-height: 1.5;
+
+          &:hover,
+          &[aria-expanded='true'] {
             color: var(--global-theme-color);
-            border-color: var(--global-theme-color);
+            text-decoration: underline;
+            background: transparent;
+            box-shadow: none;
+          }
+
+          &:focus-visible {
+            outline: 2px solid var(--global-theme-color);
+            outline-offset: 3px;
           }
         }
       }

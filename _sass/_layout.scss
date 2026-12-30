@@ -18,8 +18,15 @@ body.fixed-top-nav {
 }
 
 body.sticky-bottom-footer {
-  // Remove padding below footer.
+  // Keep the footer at the bottom on short pages without covering content.
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
   padding-bottom: 0;
+
+  > .container.mt-5 {
+    flex: 1 0 auto;
+  }
 }
 
 .container {

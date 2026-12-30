@@ -1,12 +1,17 @@
 $(document).ready(function() {
-  // add toggle functionality to abstract and bibtex buttons
-  $('a.abstract').click(function() {
-    $(this).parent().parent().find(".abstract.hidden").toggleClass('open');
-    $(this).parent().parent().find(".bibtex.hidden.open").toggleClass('open');
-  });
-  $('a.bibtex').click(function() {
-    $(this).parent().parent().find(".bibtex.hidden").toggleClass('open');
-    $(this).parent().parent().find(".abstract.hidden.open").toggleClass('open');
+  // Keep the publication disclosures keyboard accessible and synchronized.
+  $('.publication-content .links button.abstract, .publication-content .links button.bibtex').on('click', function () {
+    const control = $(this);
+    const entry = control.closest('.publication-content');
+    const panel = document.getElementById(control.attr('aria-controls'));
+    const wasOpen = control.attr('aria-expanded') === 'true';
+
+    entry.find('.links button[aria-controls]').attr('aria-expanded', 'false');
+    entry.find('.abstract.hidden, .bibtex.hidden').removeClass('open').prop('hidden', true);
+    if (!wasOpen && panel) {
+      control.attr('aria-expanded', 'true');
+      $(panel).prop('hidden', false).addClass('open');
+    }
   });
   $('a').removeClass('waves-effect waves-light');
 
