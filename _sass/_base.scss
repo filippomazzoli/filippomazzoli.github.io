@@ -601,6 +601,69 @@ footer.sticky-bottom {
 }
 
 
+// Compact teaching history
+
+.teaching-list {
+  margin-top: 2rem;
+
+  .teaching-institution {
+    font-size: 1.45rem;
+    font-weight: 500;
+    border-bottom: 1px solid var(--global-divider-color);
+    padding-bottom: 0.5rem;
+    margin: 2rem 0 1rem;
+  }
+
+  .teaching-term {
+    color: var(--global-text-color-light);
+    font-size: 1rem;
+    font-weight: 500;
+    margin: 1.15rem 0 0.35rem;
+  }
+
+  .teaching-courses {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 0.75rem;
+
+    li {
+      margin-bottom: 0.35rem;
+    }
+  }
+
+  .teaching-course-link {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.15rem 0.75rem;
+    padding: 0.2rem 0;
+    text-decoration: none;
+  }
+
+  .teaching-course-title {
+    color: var(--global-theme-color);
+    font-weight: 500;
+  }
+
+  .teaching-course-description {
+    color: var(--global-text-color-light);
+  }
+
+  .teaching-course-link:hover .teaching-course-title,
+  .teaching-course-link:focus-visible .teaching-course-title {
+    text-decoration: underline;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .teaching-list .teaching-course-link {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.1rem;
+  }
+}
+
+
 // Publications
 
 .publications {
