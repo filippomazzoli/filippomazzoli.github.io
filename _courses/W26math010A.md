@@ -2,7 +2,7 @@
 layout: page
 title: MATH 010A
 description: Calculus of Several Variables
-img:
+img: /assets/img/courses/ucr-math-010a.svg
 importance: 2
 category: UCR (Winter 26)
 related_publications:

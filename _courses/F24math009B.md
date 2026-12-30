@@ -2,7 +2,7 @@
 layout: page
 title: MATH 009B
 description: First-year Calculus (part 2)
-img:
+img: /assets/img/courses/ucr-math-009b.svg
 importance: 1
 category: UCR (Fall 24)
 related_publications:
