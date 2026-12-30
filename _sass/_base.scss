@@ -825,6 +825,18 @@ html[data-theme="dark"] .teaching-list .teaching-course-card .teaching-course-ar
         }
       }
 
+      .publication-status {
+        color: var(--global-text-color-light);
+        font-size: 0.8rem;
+        font-weight: 500;
+        line-height: 1.5;
+        margin-bottom: 0.15rem;
+      }
+
+      .preprint-date {
+        color: var(--global-text-color-light);
+      }
+
       .title {
         font-weight: 500;
       }
