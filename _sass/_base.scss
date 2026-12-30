@@ -171,6 +171,13 @@ blockquote {
     line-height: 1.6;
   }
 
+  .post-title .pronouns {
+    color: var(--global-text-color-light);
+    font-size: 0.55em;
+    font-weight: 400;
+    white-space: nowrap;
+  }
+
   .academic-role {
     font-size: 1.05rem;
     font-weight: 500;
@@ -713,9 +720,9 @@ footer.sticky-bottom {
         height: auto;
         margin-bottom: 0.15rem;
 
-        abbr {
+        abbr.badge {
           display: inline-block;
-          color: var(--global-text-color-light);
+          color: var(--global-text-color-light) !important;
           background-color: transparent !important;
           box-shadow: none;
           padding: 0;
@@ -724,7 +731,7 @@ footer.sticky-bottom {
           text-transform: none;
 
           a {
-            color: var(--global-theme-color);
+            color: var(--global-theme-color) !important;
           }
         }
 
@@ -735,7 +742,7 @@ footer.sticky-bottom {
       }
 
       .title {
-        font-weight: bolder;
+        font-weight: 500;
       }
 
       .author {
